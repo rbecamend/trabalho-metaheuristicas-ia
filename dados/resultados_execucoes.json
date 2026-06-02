@@ -1,0 +1,6125 @@
+{
+  "metadata": {
+    "generated_at": "2026-06-02T18:17:29",
+    "n": 8,
+    "objective": "minimizar o número de conflitos entre pares de rainhas",
+    "parameters": {
+      "runs": 50,
+      "algorithms": "both",
+      "seed": 4,
+      "grasp_iterations": 100,
+      "rcl_alpha": 0.3,
+      "max_local_iterations": 200,
+      "ga_population": 20,
+      "ga_generations": 1000,
+      "crossover_rate": 0.8,
+      "mutation_rate": 0.03,
+      "output": "dados/resultados_execucoes.csv",
+      "json_output": "dados/resultados_execucoes.json"
+    }
+  },
+  "summary": {
+    "Algoritmo Genético": {
+      "runs": 50,
+      "success_count": 39,
+      "success_rate": 0.78,
+      "mean_elapsed_ms": 231.321,
+      "stdev_elapsed_ms": 281.858,
+      "mean_iterations_or_generations": 376.18,
+      "stdev_iterations_or_generations": 381.992,
+      "mean_final_h": 0.22,
+      "stdev_final_h": 0.418,
+      "best_final_h": 0,
+      "worst_final_h": 1,
+      "best_solutions": [
+        {
+          "state_0_indexed": [
+            2,
+            4,
+            1,
+            7,
+            5,
+            3,
+            6,
+            0
+          ],
+          "state_1_indexed": [
+            3,
+            5,
+            2,
+            8,
+            6,
+            4,
+            7,
+            1
+          ],
+          "h": 0,
+          "fitness": 1.0,
+          "iterations_or_generations": 9,
+          "elapsed_ms": 3.372,
+          "success": true
+        },
+        {
+          "state_0_indexed": [
+            2,
+            0,
+            6,
+            4,
+            7,
+            1,
+            3,
+            5
+          ],
+          "state_1_indexed": [
+            3,
+            1,
+            7,
+            5,
+            8,
+            2,
+            4,
+            6
+          ],
+          "h": 0,
+          "fitness": 1.0,
+          "iterations_or_generations": 11,
+          "elapsed_ms": 11.608,
+          "success": true
+        },
+        {
+          "state_0_indexed": [
+            4,
+            6,
+            1,
+            5,
+            2,
+            0,
+            7,
+            3
+          ],
+          "state_1_indexed": [
+            5,
+            7,
+            2,
+            6,
+            3,
+            1,
+            8,
+            4
+          ],
+          "h": 0,
+          "fitness": 1.0,
+          "iterations_or_generations": 11,
+          "elapsed_ms": 11.981,
+          "success": true
+        },
+        {
+          "state_0_indexed": [
+            5,
+            1,
+            6,
+            0,
+            3,
+            7,
+            4,
+            2
+          ],
+          "state_1_indexed": [
+            6,
+            2,
+            7,
+            1,
+            4,
+            8,
+            5,
+            3
+          ],
+          "h": 0,
+          "fitness": 1.0,
+          "iterations_or_generations": 12,
+          "elapsed_ms": 4.004,
+          "success": true
+        },
+        {
+          "state_0_indexed": [
+            3,
+            7,
+            0,
+            4,
+            6,
+            1,
+            5,
+            2
+          ],
+          "state_1_indexed": [
+            4,
+            8,
+            1,
+            5,
+            7,
+            2,
+            6,
+            3
+          ],
+          "h": 0,
+          "fitness": 1.0,
+          "iterations_or_generations": 21,
+          "elapsed_ms": 8.723,
+          "success": true
+        }
+      ]
+    },
+    "GRASP": {
+      "runs": 50,
+      "success_count": 50,
+      "success_rate": 1.0,
+      "mean_elapsed_ms": 4.142,
+      "stdev_elapsed_ms": 4.293,
+      "mean_iterations_or_generations": 5.24,
+      "stdev_iterations_or_generations": 5.012,
+      "mean_final_h": 0,
+      "stdev_final_h": 0.0,
+      "best_final_h": 0,
+      "worst_final_h": 0,
+      "best_solutions": [
+        {
+          "state_0_indexed": [
+            2,
+            5,
+            7,
+            0,
+            4,
+            6,
+            1,
+            3
+          ],
+          "state_1_indexed": [
+            3,
+            6,
+            8,
+            1,
+            5,
+            7,
+            2,
+            4
+          ],
+          "h": 0,
+          "fitness": 1.0,
+          "iterations_or_generations": 1,
+          "elapsed_ms": 0.156,
+          "success": true
+        },
+        {
+          "state_0_indexed": [
+            3,
+            5,
+            7,
+            1,
+            6,
+            0,
+            2,
+            4
+          ],
+          "state_1_indexed": [
+            4,
+            6,
+            8,
+            2,
+            7,
+            1,
+            3,
+            5
+          ],
+          "h": 0,
+          "fitness": 1.0,
+          "iterations_or_generations": 1,
+          "elapsed_ms": 0.161,
+          "success": true
+        },
+        {
+          "state_0_indexed": [
+            3,
+            7,
+            0,
+            4,
+            6,
+            1,
+            5,
+            2
+          ],
+          "state_1_indexed": [
+            4,
+            8,
+            1,
+            5,
+            7,
+            2,
+            6,
+            3
+          ],
+          "h": 0,
+          "fitness": 1.0,
+          "iterations_or_generations": 1,
+          "elapsed_ms": 0.697,
+          "success": true
+        },
+        {
+          "state_0_indexed": [
+            3,
+            6,
+            0,
+            7,
+            4,
+            1,
+            5,
+            2
+          ],
+          "state_1_indexed": [
+            4,
+            7,
+            1,
+            8,
+            5,
+            2,
+            6,
+            3
+          ],
+          "h": 0,
+          "fitness": 1.0,
+          "iterations_or_generations": 1,
+          "elapsed_ms": 0.71,
+          "success": true
+        },
+        {
+          "state_0_indexed": [
+            3,
+            7,
+            4,
+            2,
+            0,
+            6,
+            1,
+            5
+          ],
+          "state_1_indexed": [
+            4,
+            8,
+            5,
+            3,
+            1,
+            7,
+            2,
+            6
+          ],
+          "h": 0,
+          "fitness": 1.0,
+          "iterations_or_generations": 1,
+          "elapsed_ms": 0.731,
+          "success": true
+        }
+      ]
+    }
+  },
+  "results": [
+    {
+      "run_id": 1,
+      "algorithm": "GRASP",
+      "initial_state": [
+        3,
+        5,
+        0,
+        4,
+        6,
+        1,
+        2,
+        2
+      ],
+      "initial_state_1_indexed": [
+        4,
+        6,
+        1,
+        5,
+        7,
+        2,
+        3,
+        3
+      ],
+      "final_state": [
+        3,
+        5,
+        0,
+        4,
+        1,
+        7,
+        2,
+        6
+      ],
+      "final_state_1_indexed": [
+        4,
+        6,
+        1,
+        5,
+        2,
+        8,
+        3,
+        7
+      ],
+      "initial_h": 3,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 1,
+      "local_moves": 3,
+      "elapsed_ms": 2.017,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 2,
+      "algorithm": "GRASP",
+      "initial_state": [
+        0,
+        3,
+        6,
+        4,
+        1,
+        1,
+        5,
+        2
+      ],
+      "initial_state_1_indexed": [
+        1,
+        4,
+        7,
+        5,
+        2,
+        2,
+        6,
+        3
+      ],
+      "final_state": [
+        5,
+        1,
+        6,
+        0,
+        2,
+        4,
+        7,
+        3
+      ],
+      "final_state_1_indexed": [
+        6,
+        2,
+        7,
+        1,
+        3,
+        5,
+        8,
+        4
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 3,
+      "local_moves": 3,
+      "elapsed_ms": 3.168,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 3,
+      "algorithm": "GRASP",
+      "initial_state": [
+        4,
+        0,
+        5,
+        3,
+        1,
+        7,
+        2,
+        6
+      ],
+      "initial_state_1_indexed": [
+        5,
+        1,
+        6,
+        4,
+        2,
+        8,
+        3,
+        7
+      ],
+      "final_state": [
+        0,
+        5,
+        7,
+        2,
+        6,
+        3,
+        1,
+        4
+      ],
+      "final_state_1_indexed": [
+        1,
+        6,
+        8,
+        3,
+        7,
+        4,
+        2,
+        5
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 3,
+      "local_moves": 0,
+      "elapsed_ms": 1.587,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 4,
+      "algorithm": "GRASP",
+      "initial_state": [
+        1,
+        6,
+        0,
+        7,
+        4,
+        1,
+        5,
+        2
+      ],
+      "initial_state_1_indexed": [
+        2,
+        7,
+        1,
+        8,
+        5,
+        2,
+        6,
+        3
+      ],
+      "final_state": [
+        3,
+        6,
+        0,
+        7,
+        4,
+        1,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        4,
+        7,
+        1,
+        8,
+        5,
+        2,
+        6,
+        3
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 1,
+      "local_moves": 1,
+      "elapsed_ms": 0.71,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 5,
+      "algorithm": "GRASP",
+      "initial_state": [
+        3,
+        5,
+        0,
+        2,
+        4,
+        7,
+        1,
+        3
+      ],
+      "initial_state_1_indexed": [
+        4,
+        6,
+        1,
+        3,
+        5,
+        8,
+        2,
+        4
+      ],
+      "final_state": [
+        5,
+        2,
+        6,
+        1,
+        3,
+        7,
+        0,
+        4
+      ],
+      "final_state_1_indexed": [
+        6,
+        3,
+        7,
+        2,
+        4,
+        8,
+        1,
+        5
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 11,
+      "local_moves": 5,
+      "elapsed_ms": 9.778,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 6,
+      "algorithm": "GRASP",
+      "initial_state": [
+        5,
+        0,
+        4,
+        7,
+        0,
+        6,
+        3,
+        1
+      ],
+      "initial_state_1_indexed": [
+        6,
+        1,
+        5,
+        8,
+        1,
+        7,
+        4,
+        2
+      ],
+      "final_state": [
+        1,
+        6,
+        4,
+        7,
+        0,
+        3,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        2,
+        7,
+        5,
+        8,
+        1,
+        4,
+        6,
+        3
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 15,
+      "local_moves": 2,
+      "elapsed_ms": 10.863,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 7,
+      "algorithm": "GRASP",
+      "initial_state": [
+        4,
+        2,
+        0,
+        3,
+        7,
+        0,
+        1,
+        6
+      ],
+      "initial_state_1_indexed": [
+        5,
+        3,
+        1,
+        4,
+        8,
+        1,
+        2,
+        7
+      ],
+      "final_state": [
+        5,
+        1,
+        6,
+        0,
+        2,
+        4,
+        7,
+        3
+      ],
+      "final_state_1_indexed": [
+        6,
+        2,
+        7,
+        1,
+        3,
+        5,
+        8,
+        4
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 3,
+      "local_moves": 3,
+      "elapsed_ms": 3.197,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 8,
+      "algorithm": "GRASP",
+      "initial_state": [
+        5,
+        1,
+        6,
+        0,
+        2,
+        7,
+        3,
+        3
+      ],
+      "initial_state_1_indexed": [
+        6,
+        2,
+        7,
+        1,
+        3,
+        8,
+        4,
+        4
+      ],
+      "final_state": [
+        5,
+        1,
+        6,
+        0,
+        2,
+        4,
+        7,
+        3
+      ],
+      "final_state_1_indexed": [
+        6,
+        2,
+        7,
+        1,
+        3,
+        5,
+        8,
+        4
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 2,
+      "local_moves": 2,
+      "elapsed_ms": 1.939,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 9,
+      "algorithm": "GRASP",
+      "initial_state": [
+        1,
+        4,
+        2,
+        7,
+        3,
+        7,
+        0,
+        2
+      ],
+      "initial_state_1_indexed": [
+        2,
+        5,
+        3,
+        8,
+        4,
+        8,
+        1,
+        3
+      ],
+      "final_state": [
+        2,
+        6,
+        1,
+        7,
+        5,
+        3,
+        0,
+        4
+      ],
+      "final_state_1_indexed": [
+        3,
+        7,
+        2,
+        8,
+        6,
+        4,
+        1,
+        5
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 2,
+      "local_moves": 0,
+      "elapsed_ms": 0.828,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 10,
+      "algorithm": "GRASP",
+      "initial_state": [
+        3,
+        5,
+        2,
+        4,
+        6,
+        0,
+        7,
+        1
+      ],
+      "initial_state_1_indexed": [
+        4,
+        6,
+        3,
+        5,
+        7,
+        1,
+        8,
+        2
+      ],
+      "final_state": [
+        5,
+        2,
+        4,
+        6,
+        0,
+        3,
+        1,
+        7
+      ],
+      "final_state_1_indexed": [
+        6,
+        3,
+        5,
+        7,
+        1,
+        4,
+        2,
+        8
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 2,
+      "local_moves": 0,
+      "elapsed_ms": 0.846,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 11,
+      "algorithm": "GRASP",
+      "initial_state": [
+        5,
+        3,
+        1,
+        7,
+        2,
+        6,
+        6,
+        0
+      ],
+      "initial_state_1_indexed": [
+        6,
+        4,
+        2,
+        8,
+        3,
+        7,
+        7,
+        1
+      ],
+      "final_state": [
+        6,
+        4,
+        2,
+        0,
+        5,
+        7,
+        1,
+        3
+      ],
+      "final_state_1_indexed": [
+        7,
+        5,
+        3,
+        1,
+        6,
+        8,
+        2,
+        4
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 4,
+      "local_moves": 3,
+      "elapsed_ms": 3.813,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 12,
+      "algorithm": "GRASP",
+      "initial_state": [
+        1,
+        3,
+        6,
+        0,
+        7,
+        4,
+        1,
+        5
+      ],
+      "initial_state_1_indexed": [
+        2,
+        4,
+        7,
+        1,
+        8,
+        5,
+        2,
+        6
+      ],
+      "final_state": [
+        4,
+        2,
+        7,
+        3,
+        6,
+        0,
+        5,
+        1
+      ],
+      "final_state_1_indexed": [
+        5,
+        3,
+        8,
+        4,
+        7,
+        1,
+        6,
+        2
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 4,
+      "local_moves": 2,
+      "elapsed_ms": 3.276,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 13,
+      "algorithm": "GRASP",
+      "initial_state": [
+        6,
+        0,
+        5,
+        1,
+        4,
+        7,
+        3,
+        2
+      ],
+      "initial_state_1_indexed": [
+        7,
+        1,
+        6,
+        2,
+        5,
+        8,
+        4,
+        3
+      ],
+      "final_state": [
+        3,
+        1,
+        7,
+        4,
+        6,
+        0,
+        2,
+        5
+      ],
+      "final_state_1_indexed": [
+        4,
+        2,
+        8,
+        5,
+        7,
+        1,
+        3,
+        6
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 5,
+      "local_moves": 1,
+      "elapsed_ms": 3.457,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 14,
+      "algorithm": "GRASP",
+      "initial_state": [
+        3,
+        5,
+        0,
+        2,
+        6,
+        7,
+        1,
+        4
+      ],
+      "initial_state_1_indexed": [
+        4,
+        6,
+        1,
+        3,
+        7,
+        8,
+        2,
+        5
+      ],
+      "final_state": [
+        4,
+        7,
+        3,
+        0,
+        6,
+        1,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        5,
+        8,
+        4,
+        1,
+        7,
+        2,
+        6,
+        3
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 9,
+      "local_moves": 3,
+      "elapsed_ms": 7.262,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 15,
+      "algorithm": "GRASP",
+      "initial_state": [
+        3,
+        5,
+        7,
+        1,
+        6,
+        0,
+        2,
+        4
+      ],
+      "initial_state_1_indexed": [
+        4,
+        6,
+        8,
+        2,
+        7,
+        1,
+        3,
+        5
+      ],
+      "final_state": [
+        3,
+        5,
+        7,
+        1,
+        6,
+        0,
+        2,
+        4
+      ],
+      "final_state_1_indexed": [
+        4,
+        6,
+        8,
+        2,
+        7,
+        1,
+        3,
+        5
+      ],
+      "initial_h": 0,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 1,
+      "local_moves": 0,
+      "elapsed_ms": 0.161,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 16,
+      "algorithm": "GRASP",
+      "initial_state": [
+        7,
+        4,
+        1,
+        3,
+        0,
+        6,
+        4,
+        2
+      ],
+      "initial_state_1_indexed": [
+        8,
+        5,
+        2,
+        4,
+        1,
+        7,
+        5,
+        3
+      ],
+      "final_state": [
+        2,
+        4,
+        6,
+        0,
+        3,
+        1,
+        7,
+        5
+      ],
+      "final_state_1_indexed": [
+        3,
+        5,
+        7,
+        1,
+        4,
+        2,
+        8,
+        6
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 3,
+      "local_moves": 2,
+      "elapsed_ms": 2.622,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 17,
+      "algorithm": "GRASP",
+      "initial_state": [
+        2,
+        4,
+        1,
+        3,
+        0,
+        6,
+        4,
+        5
+      ],
+      "initial_state_1_indexed": [
+        3,
+        5,
+        2,
+        4,
+        1,
+        7,
+        5,
+        6
+      ],
+      "final_state": [
+        3,
+        1,
+        6,
+        4,
+        0,
+        7,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        4,
+        2,
+        7,
+        5,
+        1,
+        8,
+        6,
+        3
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 2,
+      "local_moves": 2,
+      "elapsed_ms": 1.913,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 18,
+      "algorithm": "GRASP",
+      "initial_state": [
+        0,
+        2,
+        5,
+        1,
+        6,
+        4,
+        3,
+        1
+      ],
+      "initial_state_1_indexed": [
+        1,
+        3,
+        6,
+        2,
+        7,
+        5,
+        4,
+        2
+      ],
+      "final_state": [
+        2,
+        5,
+        7,
+        0,
+        4,
+        6,
+        1,
+        3
+      ],
+      "final_state_1_indexed": [
+        3,
+        6,
+        8,
+        1,
+        5,
+        7,
+        2,
+        4
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 11,
+      "local_moves": 3,
+      "elapsed_ms": 8.663,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 19,
+      "algorithm": "GRASP",
+      "initial_state": [
+        3,
+        1,
+        4,
+        2,
+        0,
+        6,
+        1,
+        5
+      ],
+      "initial_state_1_indexed": [
+        4,
+        2,
+        5,
+        3,
+        1,
+        7,
+        2,
+        6
+      ],
+      "final_state": [
+        3,
+        7,
+        4,
+        2,
+        0,
+        6,
+        1,
+        5
+      ],
+      "final_state_1_indexed": [
+        4,
+        8,
+        5,
+        3,
+        1,
+        7,
+        2,
+        6
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 1,
+      "local_moves": 1,
+      "elapsed_ms": 0.731,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 20,
+      "algorithm": "GRASP",
+      "initial_state": [
+        2,
+        5,
+        7,
+        0,
+        4,
+        6,
+        1,
+        3
+      ],
+      "initial_state_1_indexed": [
+        3,
+        6,
+        8,
+        1,
+        5,
+        7,
+        2,
+        4
+      ],
+      "final_state": [
+        2,
+        5,
+        7,
+        0,
+        4,
+        6,
+        1,
+        3
+      ],
+      "final_state_1_indexed": [
+        3,
+        6,
+        8,
+        1,
+        5,
+        7,
+        2,
+        4
+      ],
+      "initial_h": 0,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 1,
+      "local_moves": 0,
+      "elapsed_ms": 0.156,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 21,
+      "algorithm": "GRASP",
+      "initial_state": [
+        7,
+        2,
+        6,
+        1,
+        1,
+        5,
+        0,
+        2
+      ],
+      "initial_state_1_indexed": [
+        8,
+        3,
+        7,
+        2,
+        2,
+        6,
+        1,
+        3
+      ],
+      "final_state": [
+        0,
+        4,
+        7,
+        5,
+        2,
+        6,
+        1,
+        3
+      ],
+      "final_state_1_indexed": [
+        1,
+        5,
+        8,
+        6,
+        3,
+        7,
+        2,
+        4
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 2,
+      "local_moves": 0,
+      "elapsed_ms": 0.842,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 22,
+      "algorithm": "GRASP",
+      "initial_state": [
+        6,
+        0,
+        5,
+        1,
+        4,
+        7,
+        3,
+        2
+      ],
+      "initial_state_1_indexed": [
+        7,
+        1,
+        6,
+        2,
+        5,
+        8,
+        4,
+        3
+      ],
+      "final_state": [
+        2,
+        4,
+        7,
+        3,
+        0,
+        6,
+        1,
+        5
+      ],
+      "final_state_1_indexed": [
+        3,
+        5,
+        8,
+        4,
+        1,
+        7,
+        2,
+        6
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 3,
+      "local_moves": 0,
+      "elapsed_ms": 1.537,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 23,
+      "algorithm": "GRASP",
+      "initial_state": [
+        6,
+        1,
+        3,
+        7,
+        0,
+        4,
+        5,
+        2
+      ],
+      "initial_state_1_indexed": [
+        7,
+        2,
+        4,
+        8,
+        1,
+        5,
+        6,
+        3
+      ],
+      "final_state": [
+        7,
+        2,
+        0,
+        5,
+        1,
+        4,
+        6,
+        3
+      ],
+      "final_state_1_indexed": [
+        8,
+        3,
+        1,
+        6,
+        2,
+        5,
+        7,
+        4
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 5,
+      "local_moves": 1,
+      "elapsed_ms": 3.4,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 24,
+      "algorithm": "GRASP",
+      "initial_state": [
+        3,
+        7,
+        2,
+        4,
+        6,
+        1,
+        5,
+        2
+      ],
+      "initial_state_1_indexed": [
+        4,
+        8,
+        3,
+        5,
+        7,
+        2,
+        6,
+        3
+      ],
+      "final_state": [
+        3,
+        7,
+        0,
+        4,
+        6,
+        1,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        4,
+        8,
+        1,
+        5,
+        7,
+        2,
+        6,
+        3
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 1,
+      "local_moves": 1,
+      "elapsed_ms": 0.697,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 25,
+      "algorithm": "GRASP",
+      "initial_state": [
+        3,
+        5,
+        7,
+        1,
+        4,
+        2,
+        0,
+        6
+      ],
+      "initial_state_1_indexed": [
+        4,
+        6,
+        8,
+        2,
+        5,
+        3,
+        1,
+        7
+      ],
+      "final_state": [
+        0,
+        5,
+        7,
+        2,
+        6,
+        3,
+        1,
+        4
+      ],
+      "final_state_1_indexed": [
+        1,
+        6,
+        8,
+        3,
+        7,
+        4,
+        2,
+        5
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 23,
+      "local_moves": 4,
+      "elapsed_ms": 17.408,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 26,
+      "algorithm": "GRASP",
+      "initial_state": [
+        7,
+        5,
+        3,
+        6,
+        4,
+        0,
+        2,
+        4
+      ],
+      "initial_state_1_indexed": [
+        8,
+        6,
+        4,
+        7,
+        5,
+        1,
+        3,
+        5
+      ],
+      "final_state": [
+        4,
+        2,
+        7,
+        3,
+        6,
+        0,
+        5,
+        1
+      ],
+      "final_state_1_indexed": [
+        5,
+        3,
+        8,
+        4,
+        7,
+        1,
+        6,
+        2
+      ],
+      "initial_h": 3,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 3,
+      "local_moves": 2,
+      "elapsed_ms": 2.885,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 27,
+      "algorithm": "GRASP",
+      "initial_state": [
+        1,
+        4,
+        2,
+        0,
+        6,
+        3,
+        5,
+        7
+      ],
+      "initial_state_1_indexed": [
+        2,
+        5,
+        3,
+        1,
+        7,
+        4,
+        6,
+        8
+      ],
+      "final_state": [
+        7,
+        1,
+        3,
+        0,
+        6,
+        4,
+        2,
+        5
+      ],
+      "final_state_1_indexed": [
+        8,
+        2,
+        4,
+        1,
+        7,
+        5,
+        3,
+        6
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 6,
+      "local_moves": 0,
+      "elapsed_ms": 3.624,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 28,
+      "algorithm": "GRASP",
+      "initial_state": [
+        7,
+        4,
+        2,
+        0,
+        5,
+        3,
+        6,
+        6
+      ],
+      "initial_state_1_indexed": [
+        8,
+        5,
+        3,
+        1,
+        6,
+        4,
+        7,
+        7
+      ],
+      "final_state": [
+        5,
+        2,
+        6,
+        1,
+        7,
+        4,
+        0,
+        3
+      ],
+      "final_state_1_indexed": [
+        6,
+        3,
+        7,
+        2,
+        8,
+        5,
+        1,
+        4
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 2,
+      "local_moves": 1,
+      "elapsed_ms": 1.398,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 29,
+      "algorithm": "GRASP",
+      "initial_state": [
+        2,
+        0,
+        6,
+        4,
+        7,
+        5,
+        3,
+        1
+      ],
+      "initial_state_1_indexed": [
+        3,
+        1,
+        7,
+        5,
+        8,
+        6,
+        4,
+        2
+      ],
+      "final_state": [
+        4,
+        2,
+        7,
+        3,
+        6,
+        0,
+        5,
+        1
+      ],
+      "final_state_1_indexed": [
+        5,
+        3,
+        8,
+        4,
+        7,
+        1,
+        6,
+        2
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 2,
+      "local_moves": 0,
+      "elapsed_ms": 0.858,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 30,
+      "algorithm": "GRASP",
+      "initial_state": [
+        2,
+        6,
+        3,
+        0,
+        4,
+        1,
+        5,
+        7
+      ],
+      "initial_state_1_indexed": [
+        3,
+        7,
+        4,
+        1,
+        5,
+        2,
+        6,
+        8
+      ],
+      "final_state": [
+        3,
+        6,
+        4,
+        1,
+        5,
+        0,
+        2,
+        7
+      ],
+      "final_state_1_indexed": [
+        4,
+        7,
+        5,
+        2,
+        6,
+        1,
+        3,
+        8
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 2,
+      "local_moves": 0,
+      "elapsed_ms": 0.863,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 31,
+      "algorithm": "GRASP",
+      "initial_state": [
+        6,
+        2,
+        5,
+        7,
+        0,
+        3,
+        1,
+        4
+      ],
+      "initial_state_1_indexed": [
+        7,
+        3,
+        6,
+        8,
+        1,
+        4,
+        2,
+        5
+      ],
+      "final_state": [
+        0,
+        6,
+        3,
+        5,
+        7,
+        1,
+        4,
+        2
+      ],
+      "final_state_1_indexed": [
+        1,
+        7,
+        4,
+        6,
+        8,
+        2,
+        5,
+        3
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 2,
+      "local_moves": 0,
+      "elapsed_ms": 0.856,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 32,
+      "algorithm": "GRASP",
+      "initial_state": [
+        0,
+        7,
+        5,
+        2,
+        6,
+        1,
+        3,
+        5
+      ],
+      "initial_state_1_indexed": [
+        1,
+        8,
+        6,
+        3,
+        7,
+        2,
+        4,
+        6
+      ],
+      "final_state": [
+        5,
+        3,
+        6,
+        0,
+        7,
+        1,
+        4,
+        2
+      ],
+      "final_state_1_indexed": [
+        6,
+        4,
+        7,
+        1,
+        8,
+        2,
+        5,
+        3
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 2,
+      "local_moves": 0,
+      "elapsed_ms": 0.854,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 33,
+      "algorithm": "GRASP",
+      "initial_state": [
+        6,
+        2,
+        0,
+        7,
+        4,
+        2,
+        5,
+        1
+      ],
+      "initial_state_1_indexed": [
+        7,
+        3,
+        1,
+        8,
+        5,
+        3,
+        6,
+        2
+      ],
+      "final_state": [
+        4,
+        6,
+        0,
+        3,
+        1,
+        7,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        5,
+        7,
+        1,
+        4,
+        2,
+        8,
+        6,
+        3
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 6,
+      "local_moves": 5,
+      "elapsed_ms": 6.421,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 34,
+      "algorithm": "GRASP",
+      "initial_state": [
+        1,
+        3,
+        7,
+        2,
+        4,
+        0,
+        6,
+        5
+      ],
+      "initial_state_1_indexed": [
+        2,
+        4,
+        8,
+        3,
+        5,
+        1,
+        7,
+        6
+      ],
+      "final_state": [
+        2,
+        6,
+        1,
+        7,
+        4,
+        0,
+        3,
+        5
+      ],
+      "final_state_1_indexed": [
+        3,
+        7,
+        2,
+        8,
+        5,
+        1,
+        4,
+        6
+      ],
+      "initial_h": 3,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 2,
+      "local_moves": 2,
+      "elapsed_ms": 1.97,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 35,
+      "algorithm": "GRASP",
+      "initial_state": [
+        3,
+        5,
+        7,
+        4,
+        6,
+        0,
+        2,
+        7
+      ],
+      "initial_state_1_indexed": [
+        4,
+        6,
+        8,
+        5,
+        7,
+        1,
+        3,
+        8
+      ],
+      "final_state": [
+        2,
+        4,
+        1,
+        7,
+        0,
+        6,
+        3,
+        5
+      ],
+      "final_state_1_indexed": [
+        3,
+        5,
+        2,
+        8,
+        1,
+        7,
+        4,
+        6
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 3,
+      "local_moves": 0,
+      "elapsed_ms": 1.55,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 36,
+      "algorithm": "GRASP",
+      "initial_state": [
+        4,
+        6,
+        3,
+        0,
+        7,
+        1,
+        6,
+        2
+      ],
+      "initial_state_1_indexed": [
+        5,
+        7,
+        4,
+        1,
+        8,
+        2,
+        7,
+        3
+      ],
+      "final_state": [
+        0,
+        5,
+        7,
+        2,
+        6,
+        3,
+        1,
+        4
+      ],
+      "final_state_1_indexed": [
+        1,
+        6,
+        8,
+        3,
+        7,
+        4,
+        2,
+        5
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 9,
+      "local_moves": 6,
+      "elapsed_ms": 8.923,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 37,
+      "algorithm": "GRASP",
+      "initial_state": [
+        1,
+        5,
+        7,
+        0,
+        6,
+        3,
+        1,
+        7
+      ],
+      "initial_state_1_indexed": [
+        2,
+        6,
+        8,
+        1,
+        7,
+        4,
+        2,
+        8
+      ],
+      "final_state": [
+        4,
+        1,
+        3,
+        6,
+        2,
+        7,
+        5,
+        0
+      ],
+      "final_state_1_indexed": [
+        5,
+        2,
+        4,
+        7,
+        3,
+        8,
+        6,
+        1
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 3,
+      "local_moves": 0,
+      "elapsed_ms": 1.542,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 38,
+      "algorithm": "GRASP",
+      "initial_state": [
+        7,
+        1,
+        6,
+        0,
+        5,
+        3,
+        5,
+        3
+      ],
+      "initial_state_1_indexed": [
+        8,
+        2,
+        7,
+        1,
+        6,
+        4,
+        6,
+        4
+      ],
+      "final_state": [
+        6,
+        0,
+        2,
+        7,
+        5,
+        3,
+        1,
+        4
+      ],
+      "final_state_1_indexed": [
+        7,
+        1,
+        3,
+        8,
+        6,
+        4,
+        2,
+        5
+      ],
+      "initial_h": 3,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 5,
+      "local_moves": 4,
+      "elapsed_ms": 5.123,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 39,
+      "algorithm": "GRASP",
+      "initial_state": [
+        6,
+        1,
+        7,
+        5,
+        3,
+        0,
+        4,
+        4
+      ],
+      "initial_state_1_indexed": [
+        7,
+        2,
+        8,
+        6,
+        4,
+        1,
+        5,
+        5
+      ],
+      "final_state": [
+        2,
+        4,
+        1,
+        7,
+        0,
+        6,
+        3,
+        5
+      ],
+      "final_state_1_indexed": [
+        3,
+        5,
+        2,
+        8,
+        1,
+        7,
+        4,
+        6
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 4,
+      "local_moves": 1,
+      "elapsed_ms": 2.777,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 40,
+      "algorithm": "GRASP",
+      "initial_state": [
+        1,
+        7,
+        0,
+        3,
+        6,
+        4,
+        2,
+        5
+      ],
+      "initial_state_1_indexed": [
+        2,
+        8,
+        1,
+        4,
+        7,
+        5,
+        3,
+        6
+      ],
+      "final_state": [
+        5,
+        1,
+        6,
+        0,
+        3,
+        7,
+        4,
+        2
+      ],
+      "final_state_1_indexed": [
+        6,
+        2,
+        7,
+        1,
+        4,
+        8,
+        5,
+        3
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 14,
+      "local_moves": 7,
+      "elapsed_ms": 12.988,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 41,
+      "algorithm": "GRASP",
+      "initial_state": [
+        3,
+        6,
+        0,
+        2,
+        5,
+        1,
+        7,
+        4
+      ],
+      "initial_state_1_indexed": [
+        4,
+        7,
+        1,
+        3,
+        6,
+        2,
+        8,
+        5
+      ],
+      "final_state": [
+        5,
+        2,
+        6,
+        1,
+        3,
+        7,
+        0,
+        4
+      ],
+      "final_state_1_indexed": [
+        6,
+        3,
+        7,
+        2,
+        4,
+        8,
+        1,
+        5
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 8,
+      "local_moves": 3,
+      "elapsed_ms": 6.741,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 42,
+      "algorithm": "GRASP",
+      "initial_state": [
+        4,
+        0,
+        5,
+        3,
+        6,
+        7,
+        2,
+        1
+      ],
+      "initial_state_1_indexed": [
+        5,
+        1,
+        6,
+        4,
+        7,
+        8,
+        3,
+        2
+      ],
+      "final_state": [
+        2,
+        4,
+        1,
+        7,
+        0,
+        6,
+        3,
+        5
+      ],
+      "final_state_1_indexed": [
+        3,
+        5,
+        2,
+        8,
+        1,
+        7,
+        4,
+        6
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 2,
+      "local_moves": 0,
+      "elapsed_ms": 0.87,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 43,
+      "algorithm": "GRASP",
+      "initial_state": [
+        1,
+        3,
+        6,
+        2,
+        7,
+        5,
+        0,
+        5
+      ],
+      "initial_state_1_indexed": [
+        2,
+        4,
+        7,
+        3,
+        8,
+        6,
+        1,
+        6
+      ],
+      "final_state": [
+        5,
+        7,
+        1,
+        3,
+        0,
+        6,
+        4,
+        2
+      ],
+      "final_state_1_indexed": [
+        6,
+        8,
+        2,
+        4,
+        1,
+        7,
+        5,
+        3
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 9,
+      "local_moves": 2,
+      "elapsed_ms": 6.769,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 44,
+      "algorithm": "GRASP",
+      "initial_state": [
+        0,
+        7,
+        3,
+        1,
+        6,
+        2,
+        5,
+        2
+      ],
+      "initial_state_1_indexed": [
+        1,
+        8,
+        4,
+        2,
+        7,
+        3,
+        6,
+        3
+      ],
+      "final_state": [
+        6,
+        0,
+        2,
+        7,
+        5,
+        3,
+        1,
+        4
+      ],
+      "final_state_1_indexed": [
+        7,
+        1,
+        3,
+        8,
+        6,
+        4,
+        2,
+        5
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 8,
+      "local_moves": 2,
+      "elapsed_ms": 6.245,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 45,
+      "algorithm": "GRASP",
+      "initial_state": [
+        3,
+        7,
+        0,
+        4,
+        1,
+        5,
+        6,
+        2
+      ],
+      "initial_state_1_indexed": [
+        4,
+        8,
+        1,
+        5,
+        2,
+        6,
+        7,
+        3
+      ],
+      "final_state": [
+        5,
+        0,
+        4,
+        1,
+        7,
+        2,
+        6,
+        3
+      ],
+      "final_state_1_indexed": [
+        6,
+        1,
+        5,
+        2,
+        8,
+        3,
+        7,
+        4
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 5,
+      "local_moves": 0,
+      "elapsed_ms": 2.945,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 46,
+      "algorithm": "GRASP",
+      "initial_state": [
+        5,
+        7,
+        1,
+        6,
+        2,
+        5,
+        3,
+        0
+      ],
+      "initial_state_1_indexed": [
+        6,
+        8,
+        2,
+        7,
+        3,
+        6,
+        4,
+        1
+      ],
+      "final_state": [
+        2,
+        5,
+        1,
+        6,
+        0,
+        3,
+        7,
+        4
+      ],
+      "final_state_1_indexed": [
+        3,
+        6,
+        2,
+        7,
+        1,
+        4,
+        8,
+        5
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 17,
+      "local_moves": 7,
+      "elapsed_ms": 15.048,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 47,
+      "algorithm": "GRASP",
+      "initial_state": [
+        1,
+        3,
+        6,
+        0,
+        7,
+        4,
+        1,
+        5
+      ],
+      "initial_state_1_indexed": [
+        2,
+        4,
+        7,
+        1,
+        8,
+        5,
+        2,
+        6
+      ],
+      "final_state": [
+        2,
+        5,
+        3,
+        1,
+        7,
+        4,
+        6,
+        0
+      ],
+      "final_state_1_indexed": [
+        3,
+        6,
+        4,
+        2,
+        8,
+        5,
+        7,
+        1
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 4,
+      "local_moves": 1,
+      "elapsed_ms": 2.802,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 48,
+      "algorithm": "GRASP",
+      "initial_state": [
+        1,
+        6,
+        2,
+        5,
+        7,
+        0,
+        4,
+        3
+      ],
+      "initial_state_1_indexed": [
+        2,
+        7,
+        3,
+        6,
+        8,
+        1,
+        5,
+        4
+      ],
+      "final_state": [
+        7,
+        2,
+        0,
+        5,
+        1,
+        4,
+        6,
+        3
+      ],
+      "final_state_1_indexed": [
+        8,
+        3,
+        1,
+        6,
+        2,
+        5,
+        7,
+        4
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 19,
+      "local_moves": 6,
+      "elapsed_ms": 16.452,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 49,
+      "algorithm": "GRASP",
+      "initial_state": [
+        0,
+        7,
+        3,
+        1,
+        6,
+        2,
+        5,
+        2
+      ],
+      "initial_state_1_indexed": [
+        1,
+        8,
+        4,
+        2,
+        7,
+        3,
+        6,
+        3
+      ],
+      "final_state": [
+        2,
+        5,
+        1,
+        4,
+        7,
+        0,
+        6,
+        3
+      ],
+      "final_state_1_indexed": [
+        3,
+        6,
+        2,
+        5,
+        8,
+        1,
+        7,
+        4
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 5,
+      "local_moves": 1,
+      "elapsed_ms": 3.564,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 50,
+      "algorithm": "GRASP",
+      "initial_state": [
+        1,
+        4,
+        7,
+        0,
+        6,
+        3,
+        5,
+        7
+      ],
+      "initial_state_1_indexed": [
+        2,
+        5,
+        8,
+        1,
+        7,
+        4,
+        6,
+        8
+      ],
+      "final_state": [
+        1,
+        4,
+        6,
+        0,
+        2,
+        7,
+        5,
+        3
+      ],
+      "final_state_1_indexed": [
+        2,
+        5,
+        7,
+        1,
+        3,
+        8,
+        6,
+        4
+      ],
+      "initial_h": 1,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 2,
+      "local_moves": 2,
+      "elapsed_ms": 2.141,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "alpha": 0.3,
+        "max_iteracoes": 100,
+        "max_busca_local": 200
+      }
+    },
+    {
+      "run_id": 1,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        0,
+        1,
+        3,
+        1,
+        7,
+        7,
+        0,
+        6
+      ],
+      "initial_state_1_indexed": [
+        1,
+        2,
+        4,
+        2,
+        8,
+        8,
+        1,
+        7
+      ],
+      "final_state": [
+        0,
+        2,
+        6,
+        2,
+        7,
+        1,
+        3,
+        5
+      ],
+      "final_state_1_indexed": [
+        1,
+        3,
+        7,
+        3,
+        8,
+        2,
+        4,
+        6
+      ],
+      "initial_h": 4,
+      "final_h": 1,
+      "fitness": 0.5,
+      "iterations_or_generations": 1000,
+      "local_moves": 0,
+      "elapsed_ms": 900.7,
+      "success": false,
+      "stop_reason": "limite_geracoes",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 2,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        2,
+        5,
+        1,
+        4,
+        0,
+        0,
+        3,
+        4
+      ],
+      "initial_state_1_indexed": [
+        3,
+        6,
+        2,
+        5,
+        1,
+        1,
+        4,
+        5
+      ],
+      "final_state": [
+        2,
+        5,
+        1,
+        4,
+        0,
+        0,
+        3,
+        7
+      ],
+      "final_state_1_indexed": [
+        3,
+        6,
+        2,
+        5,
+        1,
+        1,
+        4,
+        8
+      ],
+      "initial_h": 3,
+      "final_h": 1,
+      "fitness": 0.5,
+      "iterations_or_generations": 1000,
+      "local_moves": 0,
+      "elapsed_ms": 888.018,
+      "success": false,
+      "stop_reason": "limite_geracoes",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 3,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        3,
+        0,
+        4,
+        2,
+        0,
+        6,
+        6,
+        1
+      ],
+      "initial_state_1_indexed": [
+        4,
+        1,
+        5,
+        3,
+        1,
+        7,
+        7,
+        2
+      ],
+      "final_state": [
+        2,
+        4,
+        1,
+        7,
+        0,
+        6,
+        3,
+        5
+      ],
+      "final_state_1_indexed": [
+        3,
+        5,
+        2,
+        8,
+        1,
+        7,
+        4,
+        6
+      ],
+      "initial_h": 3,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 134,
+      "local_moves": 0,
+      "elapsed_ms": 124.994,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 4,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        2,
+        5,
+        2,
+        0,
+        0,
+        6,
+        1,
+        7
+      ],
+      "initial_state_1_indexed": [
+        3,
+        6,
+        3,
+        1,
+        1,
+        7,
+        2,
+        8
+      ],
+      "final_state": [
+        2,
+        5,
+        7,
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "final_state_1_indexed": [
+        3,
+        6,
+        8,
+        1,
+        4,
+        7,
+        5,
+        2
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 149,
+      "local_moves": 0,
+      "elapsed_ms": 135.041,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 5,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        0,
+        4,
+        1,
+        7,
+        0,
+        2,
+        4,
+        1
+      ],
+      "initial_state_1_indexed": [
+        1,
+        5,
+        2,
+        8,
+        1,
+        3,
+        5,
+        2
+      ],
+      "final_state": [
+        0,
+        6,
+        4,
+        7,
+        1,
+        3,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        1,
+        7,
+        5,
+        8,
+        2,
+        4,
+        6,
+        3
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 73,
+      "local_moves": 0,
+      "elapsed_ms": 70.615,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 6,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        0,
+        0,
+        2,
+        4,
+        6,
+        1,
+        3,
+        2
+      ],
+      "initial_state_1_indexed": [
+        1,
+        1,
+        3,
+        5,
+        7,
+        2,
+        4,
+        3
+      ],
+      "final_state": [
+        0,
+        6,
+        3,
+        1,
+        4,
+        7,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        1,
+        7,
+        4,
+        2,
+        5,
+        8,
+        6,
+        3
+      ],
+      "initial_h": 4,
+      "final_h": 1,
+      "fitness": 0.5,
+      "iterations_or_generations": 1000,
+      "local_moves": 0,
+      "elapsed_ms": 887.777,
+      "success": false,
+      "stop_reason": "limite_geracoes",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 7,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        4,
+        1,
+        3,
+        4,
+        6,
+        0,
+        2,
+        6
+      ],
+      "initial_state_1_indexed": [
+        5,
+        2,
+        4,
+        5,
+        7,
+        1,
+        3,
+        7
+      ],
+      "final_state": [
+        4,
+        1,
+        3,
+        5,
+        7,
+        2,
+        0,
+        6
+      ],
+      "final_state_1_indexed": [
+        5,
+        2,
+        4,
+        6,
+        8,
+        3,
+        1,
+        7
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 356,
+      "local_moves": 0,
+      "elapsed_ms": 326.634,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 8,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        3,
+        1,
+        4,
+        5,
+        1,
+        0,
+        7,
+        5
+      ],
+      "initial_state_1_indexed": [
+        4,
+        2,
+        5,
+        6,
+        2,
+        1,
+        8,
+        6
+      ],
+      "final_state": [
+        4,
+        2,
+        0,
+        6,
+        1,
+        7,
+        5,
+        3
+      ],
+      "final_state_1_indexed": [
+        5,
+        3,
+        1,
+        7,
+        2,
+        8,
+        6,
+        4
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 126,
+      "local_moves": 0,
+      "elapsed_ms": 118.972,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 9,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        0,
+        2,
+        4,
+        7,
+        3,
+        1,
+        5,
+        3
+      ],
+      "initial_state_1_indexed": [
+        1,
+        3,
+        5,
+        8,
+        4,
+        2,
+        6,
+        4
+      ],
+      "final_state": [
+        0,
+        5,
+        7,
+        2,
+        6,
+        3,
+        1,
+        4
+      ],
+      "final_state_1_indexed": [
+        1,
+        6,
+        8,
+        3,
+        7,
+        4,
+        2,
+        5
+      ],
+      "initial_h": 5,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 330,
+      "local_moves": 0,
+      "elapsed_ms": 300.811,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 10,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        2,
+        4,
+        6,
+        1,
+        7,
+        2,
+        0,
+        5
+      ],
+      "initial_state_1_indexed": [
+        3,
+        5,
+        7,
+        2,
+        8,
+        3,
+        1,
+        6
+      ],
+      "final_state": [
+        6,
+        4,
+        2,
+        0,
+        5,
+        7,
+        1,
+        3
+      ],
+      "final_state_1_indexed": [
+        7,
+        5,
+        3,
+        1,
+        6,
+        8,
+        2,
+        4
+      ],
+      "initial_h": 3,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 226,
+      "local_moves": 0,
+      "elapsed_ms": 211.137,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 11,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        7,
+        2,
+        6,
+        1,
+        2,
+        5,
+        3,
+        6
+      ],
+      "initial_state_1_indexed": [
+        8,
+        3,
+        7,
+        2,
+        3,
+        6,
+        4,
+        7
+      ],
+      "final_state": [
+        1,
+        3,
+        0,
+        0,
+        7,
+        5,
+        2,
+        6
+      ],
+      "final_state_1_indexed": [
+        2,
+        4,
+        1,
+        1,
+        8,
+        6,
+        3,
+        7
+      ],
+      "initial_h": 3,
+      "final_h": 1,
+      "fitness": 0.5,
+      "iterations_or_generations": 1000,
+      "local_moves": 0,
+      "elapsed_ms": 907.584,
+      "success": false,
+      "stop_reason": "limite_geracoes",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 12,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        2,
+        2,
+        6,
+        4,
+        7,
+        0,
+        3,
+        5
+      ],
+      "initial_state_1_indexed": [
+        3,
+        3,
+        7,
+        5,
+        8,
+        1,
+        4,
+        6
+      ],
+      "final_state": [
+        2,
+        0,
+        6,
+        4,
+        7,
+        1,
+        3,
+        5
+      ],
+      "final_state_1_indexed": [
+        3,
+        1,
+        7,
+        5,
+        8,
+        2,
+        4,
+        6
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 11,
+      "local_moves": 0,
+      "elapsed_ms": 11.608,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 13,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        6,
+        1,
+        0,
+        2,
+        0,
+        2,
+        7,
+        1
+      ],
+      "initial_state_1_indexed": [
+        7,
+        2,
+        1,
+        3,
+        1,
+        3,
+        8,
+        2
+      ],
+      "final_state": [
+        3,
+        7,
+        4,
+        2,
+        0,
+        6,
+        1,
+        5
+      ],
+      "final_state_1_indexed": [
+        4,
+        8,
+        5,
+        3,
+        1,
+        7,
+        2,
+        6
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 31,
+      "local_moves": 0,
+      "elapsed_ms": 32.004,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 14,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        7,
+        3,
+        6,
+        2,
+        5,
+        0,
+        0,
+        7
+      ],
+      "initial_state_1_indexed": [
+        8,
+        4,
+        7,
+        3,
+        6,
+        1,
+        1,
+        8
+      ],
+      "final_state": [
+        0,
+        4,
+        7,
+        5,
+        2,
+        6,
+        1,
+        3
+      ],
+      "final_state_1_indexed": [
+        1,
+        5,
+        8,
+        6,
+        3,
+        7,
+        2,
+        4
+      ],
+      "initial_h": 3,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 49,
+      "local_moves": 0,
+      "elapsed_ms": 48.125,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 15,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        5,
+        2,
+        7,
+        1,
+        3,
+        5,
+        0,
+        7
+      ],
+      "initial_state_1_indexed": [
+        6,
+        3,
+        8,
+        2,
+        4,
+        6,
+        1,
+        8
+      ],
+      "final_state": [
+        4,
+        1,
+        3,
+        5,
+        7,
+        2,
+        0,
+        6
+      ],
+      "final_state_1_indexed": [
+        5,
+        2,
+        4,
+        6,
+        8,
+        3,
+        1,
+        7
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 124,
+      "local_moves": 0,
+      "elapsed_ms": 115.326,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 16,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        4,
+        3,
+        0,
+        6,
+        7,
+        1,
+        7,
+        3
+      ],
+      "initial_state_1_indexed": [
+        5,
+        4,
+        1,
+        7,
+        8,
+        2,
+        8,
+        4
+      ],
+      "final_state": [
+        4,
+        1,
+        5,
+        0,
+        6,
+        3,
+        7,
+        2
+      ],
+      "final_state_1_indexed": [
+        5,
+        2,
+        6,
+        1,
+        7,
+        4,
+        8,
+        3
+      ],
+      "initial_h": 5,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 917,
+      "local_moves": 0,
+      "elapsed_ms": 815.35,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 17,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        4,
+        6,
+        3,
+        6,
+        2,
+        3,
+        0,
+        7
+      ],
+      "initial_state_1_indexed": [
+        5,
+        7,
+        4,
+        7,
+        3,
+        4,
+        1,
+        8
+      ],
+      "final_state": [
+        4,
+        7,
+        3,
+        0,
+        6,
+        1,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        5,
+        8,
+        4,
+        1,
+        7,
+        2,
+        6,
+        3
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 46,
+      "local_moves": 0,
+      "elapsed_ms": 45.256,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 18,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        7,
+        4,
+        3,
+        0,
+        6,
+        1,
+        5,
+        0
+      ],
+      "initial_state_1_indexed": [
+        8,
+        5,
+        4,
+        1,
+        7,
+        2,
+        6,
+        1
+      ],
+      "final_state": [
+        0,
+        6,
+        4,
+        7,
+        1,
+        3,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        1,
+        7,
+        5,
+        8,
+        2,
+        4,
+        6,
+        3
+      ],
+      "initial_h": 3,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 87,
+      "local_moves": 0,
+      "elapsed_ms": 84.35,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 19,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        2,
+        0,
+        3,
+        1,
+        3,
+        5,
+        3,
+        1
+      ],
+      "initial_state_1_indexed": [
+        3,
+        1,
+        4,
+        2,
+        4,
+        6,
+        4,
+        2
+      ],
+      "final_state": [
+        1,
+        7,
+        5,
+        0,
+        2,
+        4,
+        6,
+        3
+      ],
+      "final_state_1_indexed": [
+        2,
+        8,
+        6,
+        1,
+        3,
+        5,
+        7,
+        4
+      ],
+      "initial_h": 5,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 32,
+      "local_moves": 0,
+      "elapsed_ms": 33.672,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 20,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        2,
+        7,
+        2,
+        6,
+        5,
+        0,
+        5,
+        7
+      ],
+      "initial_state_1_indexed": [
+        3,
+        8,
+        3,
+        7,
+        6,
+        1,
+        6,
+        8
+      ],
+      "final_state": [
+        4,
+        6,
+        1,
+        5,
+        2,
+        0,
+        7,
+        3
+      ],
+      "final_state_1_indexed": [
+        5,
+        7,
+        2,
+        6,
+        3,
+        1,
+        8,
+        4
+      ],
+      "initial_h": 5,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 11,
+      "local_moves": 0,
+      "elapsed_ms": 11.981,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 21,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        4,
+        0,
+        1,
+        5,
+        5,
+        7,
+        0,
+        3
+      ],
+      "initial_state_1_indexed": [
+        5,
+        1,
+        2,
+        6,
+        6,
+        8,
+        1,
+        4
+      ],
+      "final_state": [
+        4,
+        2,
+        0,
+        6,
+        1,
+        7,
+        5,
+        3
+      ],
+      "final_state_1_indexed": [
+        5,
+        3,
+        1,
+        7,
+        2,
+        8,
+        6,
+        4
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 333,
+      "local_moves": 0,
+      "elapsed_ms": 301.915,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 22,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        7,
+        4,
+        0,
+        0,
+        6,
+        6,
+        2,
+        2
+      ],
+      "initial_state_1_indexed": [
+        8,
+        5,
+        1,
+        1,
+        7,
+        7,
+        3,
+        3
+      ],
+      "final_state": [
+        0,
+        0,
+        5,
+        7,
+        2,
+        6,
+        3,
+        1
+      ],
+      "final_state_1_indexed": [
+        1,
+        1,
+        6,
+        8,
+        3,
+        7,
+        4,
+        2
+      ],
+      "initial_h": 3,
+      "final_h": 1,
+      "fitness": 0.5,
+      "iterations_or_generations": 1000,
+      "local_moves": 0,
+      "elapsed_ms": 884.683,
+      "success": false,
+      "stop_reason": "limite_geracoes",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 23,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        0,
+        2,
+        5,
+        6,
+        4,
+        0,
+        4,
+        5
+      ],
+      "initial_state_1_indexed": [
+        1,
+        3,
+        6,
+        7,
+        5,
+        1,
+        5,
+        6
+      ],
+      "final_state": [
+        0,
+        1,
+        5,
+        2,
+        6,
+        3,
+        7,
+        4
+      ],
+      "final_state_1_indexed": [
+        1,
+        2,
+        6,
+        3,
+        7,
+        4,
+        8,
+        5
+      ],
+      "initial_h": 6,
+      "final_h": 1,
+      "fitness": 0.5,
+      "iterations_or_generations": 1000,
+      "local_moves": 0,
+      "elapsed_ms": 814.605,
+      "success": false,
+      "stop_reason": "limite_geracoes",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 24,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        3,
+        5,
+        0,
+        6,
+        4,
+        2,
+        2,
+        6
+      ],
+      "initial_state_1_indexed": [
+        4,
+        6,
+        1,
+        7,
+        5,
+        3,
+        3,
+        7
+      ],
+      "final_state": [
+        4,
+        0,
+        7,
+        5,
+        2,
+        6,
+        1,
+        3
+      ],
+      "final_state_1_indexed": [
+        5,
+        1,
+        8,
+        6,
+        3,
+        7,
+        2,
+        4
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 407,
+      "local_moves": 0,
+      "elapsed_ms": 284.999,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 25,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        0,
+        3,
+        7,
+        6,
+        5,
+        1,
+        4,
+        0
+      ],
+      "initial_state_1_indexed": [
+        1,
+        4,
+        8,
+        7,
+        6,
+        2,
+        5,
+        1
+      ],
+      "final_state": [
+        5,
+        0,
+        4,
+        1,
+        7,
+        2,
+        6,
+        3
+      ],
+      "final_state_1_indexed": [
+        6,
+        1,
+        5,
+        2,
+        8,
+        3,
+        7,
+        4
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 40,
+      "local_moves": 0,
+      "elapsed_ms": 27.196,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 26,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        0,
+        4,
+        2,
+        7,
+        3,
+        4,
+        6,
+        1
+      ],
+      "initial_state_1_indexed": [
+        1,
+        5,
+        3,
+        8,
+        4,
+        5,
+        7,
+        2
+      ],
+      "final_state": [
+        3,
+        1,
+        7,
+        5,
+        0,
+        2,
+        4,
+        6
+      ],
+      "final_state_1_indexed": [
+        4,
+        2,
+        8,
+        6,
+        1,
+        3,
+        5,
+        7
+      ],
+      "initial_h": 5,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 64,
+      "local_moves": 0,
+      "elapsed_ms": 42.336,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 27,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        4,
+        7,
+        0,
+        6,
+        3,
+        6,
+        2,
+        5
+      ],
+      "initial_state_1_indexed": [
+        5,
+        8,
+        1,
+        7,
+        4,
+        7,
+        3,
+        6
+      ],
+      "final_state": [
+        1,
+        6,
+        2,
+        5,
+        7,
+        4,
+        0,
+        3
+      ],
+      "final_state_1_indexed": [
+        2,
+        7,
+        3,
+        6,
+        8,
+        5,
+        1,
+        4
+      ],
+      "initial_h": 3,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 73,
+      "local_moves": 0,
+      "elapsed_ms": 47.371,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 28,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        1,
+        5,
+        0,
+        1,
+        0,
+        2,
+        6,
+        3
+      ],
+      "initial_state_1_indexed": [
+        2,
+        6,
+        1,
+        2,
+        1,
+        3,
+        7,
+        4
+      ],
+      "final_state": [
+        2,
+        4,
+        1,
+        7,
+        5,
+        3,
+        6,
+        0
+      ],
+      "final_state_1_indexed": [
+        3,
+        5,
+        2,
+        8,
+        6,
+        4,
+        7,
+        1
+      ],
+      "initial_h": 5,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 100,
+      "local_moves": 0,
+      "elapsed_ms": 73.246,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 29,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        0,
+        2,
+        7,
+        3,
+        6,
+        4,
+        0,
+        1
+      ],
+      "initial_state_1_indexed": [
+        1,
+        3,
+        8,
+        4,
+        7,
+        5,
+        1,
+        2
+      ],
+      "final_state": [
+        3,
+        6,
+        0,
+        7,
+        4,
+        1,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        4,
+        7,
+        1,
+        8,
+        5,
+        2,
+        6,
+        3
+      ],
+      "initial_h": 5,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 128,
+      "local_moves": 0,
+      "elapsed_ms": 72.328,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 30,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        3,
+        0,
+        0,
+        3,
+        1,
+        1,
+        6,
+        4
+      ],
+      "initial_state_1_indexed": [
+        4,
+        1,
+        1,
+        4,
+        2,
+        2,
+        7,
+        5
+      ],
+      "final_state": [
+        0,
+        6,
+        3,
+        1,
+        4,
+        7,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        1,
+        7,
+        4,
+        2,
+        5,
+        8,
+        6,
+        3
+      ],
+      "initial_h": 6,
+      "final_h": 1,
+      "fitness": 0.5,
+      "iterations_or_generations": 1000,
+      "local_moves": 0,
+      "elapsed_ms": 470.632,
+      "success": false,
+      "stop_reason": "limite_geracoes",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 31,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        4,
+        2,
+        7,
+        2,
+        6,
+        3,
+        1,
+        5
+      ],
+      "initial_state_1_indexed": [
+        5,
+        3,
+        8,
+        3,
+        7,
+        4,
+        2,
+        6
+      ],
+      "final_state": [
+        4,
+        2,
+        0,
+        6,
+        1,
+        7,
+        5,
+        3
+      ],
+      "final_state_1_indexed": [
+        5,
+        3,
+        1,
+        7,
+        2,
+        8,
+        6,
+        4
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 497,
+      "local_moves": 0,
+      "elapsed_ms": 203.492,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 32,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        5,
+        2,
+        0,
+        6,
+        0,
+        2,
+        6,
+        4
+      ],
+      "initial_state_1_indexed": [
+        6,
+        3,
+        1,
+        7,
+        1,
+        3,
+        7,
+        5
+      ],
+      "final_state": [
+        1,
+        3,
+        5,
+        7,
+        2,
+        0,
+        6,
+        4
+      ],
+      "final_state_1_indexed": [
+        2,
+        4,
+        6,
+        8,
+        3,
+        1,
+        7,
+        5
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 226,
+      "local_moves": 0,
+      "elapsed_ms": 86.516,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 33,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        1,
+        3,
+        0,
+        2,
+        7,
+        7,
+        4,
+        0
+      ],
+      "initial_state_1_indexed": [
+        2,
+        4,
+        1,
+        3,
+        8,
+        8,
+        5,
+        1
+      ],
+      "final_state": [
+        3,
+        7,
+        0,
+        4,
+        6,
+        1,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        4,
+        8,
+        1,
+        5,
+        7,
+        2,
+        6,
+        3
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 21,
+      "local_moves": 0,
+      "elapsed_ms": 8.723,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 34,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        4,
+        1,
+        7,
+        3,
+        1,
+        0,
+        5,
+        1
+      ],
+      "initial_state_1_indexed": [
+        5,
+        2,
+        8,
+        4,
+        2,
+        1,
+        6,
+        2
+      ],
+      "final_state": [
+        3,
+        1,
+        6,
+        2,
+        5,
+        7,
+        0,
+        4
+      ],
+      "final_state_1_indexed": [
+        4,
+        2,
+        7,
+        3,
+        6,
+        8,
+        1,
+        5
+      ],
+      "initial_h": 5,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 315,
+      "local_moves": 0,
+      "elapsed_ms": 118.321,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 35,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        2,
+        6,
+        1,
+        0,
+        0,
+        7,
+        4,
+        0
+      ],
+      "initial_state_1_indexed": [
+        3,
+        7,
+        2,
+        1,
+        1,
+        8,
+        5,
+        1
+      ],
+      "final_state": [
+        3,
+        6,
+        4,
+        1,
+        5,
+        0,
+        2,
+        7
+      ],
+      "final_state_1_indexed": [
+        4,
+        7,
+        5,
+        2,
+        6,
+        1,
+        3,
+        8
+      ],
+      "initial_h": 6,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 112,
+      "local_moves": 0,
+      "elapsed_ms": 45.283,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 36,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        3,
+        6,
+        4,
+        1,
+        5,
+        0,
+        0,
+        6
+      ],
+      "initial_state_1_indexed": [
+        4,
+        7,
+        5,
+        2,
+        6,
+        1,
+        1,
+        7
+      ],
+      "final_state": [
+        6,
+        0,
+        2,
+        7,
+        5,
+        3,
+        1,
+        4
+      ],
+      "final_state_1_indexed": [
+        7,
+        1,
+        3,
+        8,
+        6,
+        4,
+        2,
+        5
+      ],
+      "initial_h": 3,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 389,
+      "local_moves": 0,
+      "elapsed_ms": 137.626,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 37,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        5,
+        0,
+        6,
+        4,
+        0,
+        5,
+        7,
+        4
+      ],
+      "initial_state_1_indexed": [
+        6,
+        1,
+        7,
+        5,
+        1,
+        6,
+        8,
+        5
+      ],
+      "final_state": [
+        3,
+        5,
+        0,
+        4,
+        1,
+        7,
+        2,
+        6
+      ],
+      "final_state_1_indexed": [
+        4,
+        6,
+        1,
+        5,
+        2,
+        8,
+        3,
+        7
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 351,
+      "local_moves": 0,
+      "elapsed_ms": 117.189,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 38,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        1,
+        5,
+        2,
+        0,
+        6,
+        0,
+        5,
+        0
+      ],
+      "initial_state_1_indexed": [
+        2,
+        6,
+        3,
+        1,
+        7,
+        1,
+        6,
+        1
+      ],
+      "final_state": [
+        4,
+        2,
+        0,
+        6,
+        1,
+        7,
+        5,
+        3
+      ],
+      "final_state_1_indexed": [
+        5,
+        3,
+        1,
+        7,
+        2,
+        8,
+        6,
+        4
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 22,
+      "local_moves": 0,
+      "elapsed_ms": 7.598,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 39,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        4,
+        1,
+        5,
+        2,
+        6,
+        7,
+        3,
+        1
+      ],
+      "initial_state_1_indexed": [
+        5,
+        2,
+        6,
+        3,
+        7,
+        8,
+        4,
+        2
+      ],
+      "final_state": [
+        5,
+        2,
+        0,
+        6,
+        4,
+        7,
+        1,
+        3
+      ],
+      "final_state_1_indexed": [
+        6,
+        3,
+        1,
+        7,
+        5,
+        8,
+        2,
+        4
+      ],
+      "initial_h": 2,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 398,
+      "local_moves": 0,
+      "elapsed_ms": 124.017,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 40,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        3,
+        0,
+        7,
+        4,
+        7,
+        5,
+        0,
+        5
+      ],
+      "initial_state_1_indexed": [
+        4,
+        1,
+        8,
+        5,
+        8,
+        6,
+        1,
+        6
+      ],
+      "final_state": [
+        0,
+        6,
+        1,
+        1,
+        5,
+        7,
+        2,
+        4
+      ],
+      "final_state_1_indexed": [
+        1,
+        7,
+        2,
+        2,
+        6,
+        8,
+        3,
+        5
+      ],
+      "initial_h": 4,
+      "final_h": 1,
+      "fitness": 0.5,
+      "iterations_or_generations": 1000,
+      "local_moves": 0,
+      "elapsed_ms": 284.073,
+      "success": false,
+      "stop_reason": "limite_geracoes",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 41,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        6,
+        4,
+        2,
+        7,
+        0,
+        4,
+        6,
+        5
+      ],
+      "initial_state_1_indexed": [
+        7,
+        5,
+        3,
+        8,
+        1,
+        5,
+        7,
+        6
+      ],
+      "final_state": [
+        0,
+        4,
+        1,
+        3,
+        6,
+        2,
+        7,
+        5
+      ],
+      "final_state_1_indexed": [
+        1,
+        5,
+        2,
+        4,
+        7,
+        3,
+        8,
+        6
+      ],
+      "initial_h": 5,
+      "final_h": 1,
+      "fitness": 0.5,
+      "iterations_or_generations": 1000,
+      "local_moves": 0,
+      "elapsed_ms": 297.544,
+      "success": false,
+      "stop_reason": "limite_geracoes",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 42,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        5,
+        1,
+        6,
+        4,
+        7,
+        3,
+        2,
+        2
+      ],
+      "initial_state_1_indexed": [
+        6,
+        2,
+        7,
+        5,
+        8,
+        4,
+        3,
+        3
+      ],
+      "final_state": [
+        5,
+        1,
+        6,
+        0,
+        3,
+        7,
+        4,
+        2
+      ],
+      "final_state_1_indexed": [
+        6,
+        2,
+        7,
+        1,
+        4,
+        8,
+        5,
+        3
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 12,
+      "local_moves": 0,
+      "elapsed_ms": 4.004,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 43,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        6,
+        2,
+        0,
+        7,
+        4,
+        1,
+        5,
+        3
+      ],
+      "initial_state_1_indexed": [
+        7,
+        3,
+        1,
+        8,
+        5,
+        2,
+        6,
+        4
+      ],
+      "final_state": [
+        0,
+        6,
+        4,
+        7,
+        1,
+        3,
+        5,
+        2
+      ],
+      "final_state_1_indexed": [
+        1,
+        7,
+        5,
+        8,
+        2,
+        4,
+        6,
+        3
+      ],
+      "initial_h": 3,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 259,
+      "local_moves": 0,
+      "elapsed_ms": 74.076,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 44,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        3,
+        5,
+        5,
+        2,
+        0,
+        0,
+        3,
+        7
+      ],
+      "initial_state_1_indexed": [
+        4,
+        6,
+        6,
+        3,
+        1,
+        1,
+        4,
+        8
+      ],
+      "final_state": [
+        1,
+        6,
+        2,
+        5,
+        7,
+        4,
+        0,
+        3
+      ],
+      "final_state_1_indexed": [
+        2,
+        7,
+        3,
+        6,
+        8,
+        5,
+        1,
+        4
+      ],
+      "initial_h": 5,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 816,
+      "local_moves": 0,
+      "elapsed_ms": 242.014,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 45,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        2,
+        6,
+        4,
+        6,
+        7,
+        0,
+        2,
+        5
+      ],
+      "initial_state_1_indexed": [
+        3,
+        7,
+        5,
+        7,
+        8,
+        1,
+        3,
+        6
+      ],
+      "final_state": [
+        0,
+        6,
+        1,
+        1,
+        5,
+        7,
+        2,
+        4
+      ],
+      "final_state_1_indexed": [
+        1,
+        7,
+        2,
+        2,
+        6,
+        8,
+        3,
+        5
+      ],
+      "initial_h": 4,
+      "final_h": 1,
+      "fitness": 0.5,
+      "iterations_or_generations": 1000,
+      "local_moves": 0,
+      "elapsed_ms": 281.741,
+      "success": false,
+      "stop_reason": "limite_geracoes",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 46,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        0,
+        6,
+        1,
+        4,
+        5,
+        7,
+        2,
+        5
+      ],
+      "initial_state_1_indexed": [
+        1,
+        7,
+        2,
+        5,
+        6,
+        8,
+        3,
+        6
+      ],
+      "final_state": [
+        0,
+        6,
+        1,
+        1,
+        5,
+        7,
+        2,
+        4
+      ],
+      "final_state_1_indexed": [
+        1,
+        7,
+        2,
+        2,
+        6,
+        8,
+        3,
+        5
+      ],
+      "initial_h": 4,
+      "final_h": 1,
+      "fitness": 0.5,
+      "iterations_or_generations": 1000,
+      "local_moves": 0,
+      "elapsed_ms": 279.233,
+      "success": false,
+      "stop_reason": "limite_geracoes",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 47,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        0,
+        6,
+        3,
+        7,
+        5,
+        1,
+        5,
+        1
+      ],
+      "initial_state_1_indexed": [
+        1,
+        7,
+        4,
+        8,
+        6,
+        2,
+        6,
+        2
+      ],
+      "final_state": [
+        4,
+        1,
+        7,
+        0,
+        3,
+        6,
+        2,
+        5
+      ],
+      "final_state_1_indexed": [
+        5,
+        2,
+        8,
+        1,
+        4,
+        7,
+        3,
+        6
+      ],
+      "initial_h": 3,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 294,
+      "local_moves": 0,
+      "elapsed_ms": 87.365,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 48,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        2,
+        3,
+        2,
+        4,
+        1,
+        5,
+        0,
+        6
+      ],
+      "initial_state_1_indexed": [
+        3,
+        4,
+        3,
+        5,
+        2,
+        6,
+        1,
+        7
+      ],
+      "final_state": [
+        2,
+        5,
+        1,
+        6,
+        0,
+        3,
+        7,
+        4
+      ],
+      "final_state_1_indexed": [
+        3,
+        6,
+        2,
+        7,
+        1,
+        4,
+        8,
+        5
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 103,
+      "local_moves": 0,
+      "elapsed_ms": 31.45,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 49,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        7,
+        7,
+        2,
+        1,
+        5,
+        1,
+        0,
+        4
+      ],
+      "initial_state_1_indexed": [
+        8,
+        8,
+        3,
+        2,
+        6,
+        2,
+        1,
+        5
+      ],
+      "final_state": [
+        1,
+        7,
+        5,
+        0,
+        2,
+        4,
+        6,
+        3
+      ],
+      "final_state_1_indexed": [
+        2,
+        8,
+        6,
+        1,
+        3,
+        5,
+        7,
+        4
+      ],
+      "initial_h": 4,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 138,
+      "local_moves": 0,
+      "elapsed_ms": 43.131,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    },
+    {
+      "run_id": 50,
+      "algorithm": "Algoritmo Genético",
+      "initial_state": [
+        1,
+        0,
+        0,
+        4,
+        6,
+        2,
+        5,
+        7
+      ],
+      "initial_state_1_indexed": [
+        2,
+        1,
+        1,
+        5,
+        7,
+        3,
+        6,
+        8
+      ],
+      "final_state": [
+        2,
+        4,
+        1,
+        7,
+        5,
+        3,
+        6,
+        0
+      ],
+      "final_state_1_indexed": [
+        3,
+        5,
+        2,
+        8,
+        6,
+        4,
+        7,
+        1
+      ],
+      "initial_h": 5,
+      "final_h": 0,
+      "fitness": 1.0,
+      "iterations_or_generations": 9,
+      "local_moves": 0,
+      "elapsed_ms": 3.372,
+      "success": true,
+      "stop_reason": "solucao_encontrada",
+      "parameters": {
+        "tamanho_populacao": 20,
+        "max_geracoes": 1000,
+        "taxa_cruzamento": 0.8,
+        "taxa_mutacao": 0.03,
+        "codificacao": "24 bits, 3 bits por coluna/rainha"
+      }
+    }
+  ]
+}

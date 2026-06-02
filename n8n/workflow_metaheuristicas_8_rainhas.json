@@ -1,0 +1,178 @@
+{
+  "name": "Metaheurísticas - Problema das 8 Rainhas",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "a1d9a2a1-cf86-4f13-b969-f4e92bbd71b0",
+      "name": "Disparo Manual",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        260,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "keepOnlySet": true,
+        "values": {
+          "number": [
+            {
+              "name": "numero_execucoes",
+              "value": 50
+            },
+            {
+              "name": "semente",
+              "value": 4
+            },
+            {
+              "name": "grasp_iteracoes",
+              "value": 100
+            },
+            {
+              "name": "grasp_alpha",
+              "value": 0.3
+            },
+            {
+              "name": "busca_local_iteracoes",
+              "value": 200
+            },
+            {
+              "name": "ga_populacao",
+              "value": 20
+            },
+            {
+              "name": "ga_geracoes",
+              "value": 1000
+            },
+            {
+              "name": "ga_taxa_cruzamento",
+              "value": 0.8
+            },
+            {
+              "name": "ga_taxa_mutacao",
+              "value": 0.03
+            }
+          ],
+          "string": [
+            {
+              "name": "algoritmos",
+              "value": "both"
+            },
+            {
+              "name": "csv_saida",
+              "value": "dados/resultados_execucoes.csv"
+            },
+            {
+              "name": "json_saida",
+              "value": "dados/resultados_execucoes.json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "7a5fc8db-9c7e-4cd3-a8ee-adf681f59ab2",
+      "name": "Definir parâmetros",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 2,
+      "position": [
+        520,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const projeto = '${PROJETO_METAHEURISTICA:-$PWD}';\nconst cmd = `PROJETO=\"${projeto}\"; cd \"$PROJETO\" && bash \"$PROJETO/scripts/executar_tudo.sh\"`;\nreturn [{ json: { ...$json, projeto, comando: cmd, arquivos_gerados: { csv: 'dados/resultados_execucoes.csv', json: 'dados/resultados_execucoes.json', figuras: 'figuras/' } } }];"
+      },
+      "id": "4c4e9e89-0d2d-4771-947c-0ac78a73e667",
+      "name": "Montar comando",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        780,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "command": "={{ $json.comando }}"
+      },
+      "id": "e063a51e-18cf-4efd-a4d2-b948cc9585d3",
+      "name": "Executar algoritmos",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        1040,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const stdout = $json.stdout || '';\nconst match = stdout.match(/\\{[\\s\\S]*\\}/);\nlet resumo = {};\ntry {\n  resumo = match ? JSON.parse(match[0]) : { stdout };\n} catch (error) {\n  resumo = { erro_parse_stdout: error.message, stdout };\n}\nreturn [{\n  json: {\n    resumo,\n    observacao: 'Experimento concluído. Os arquivos CSV, JSON e figuras foram gerados dentro da pasta do projeto.'\n  }\n}];"
+      },
+      "id": "c3bf6575-ec2a-4207-9bc4-83fc9f5f0667",
+      "name": "Resumo final",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1300,
+        240
+      ]
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Disparo Manual": {
+      "main": [
+        [
+          {
+            "node": "Definir parâmetros",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Definir parâmetros": {
+      "main": [
+        [
+          {
+            "node": "Montar comando",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Montar comando": {
+      "main": [
+        [
+          {
+            "node": "Executar algoritmos",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Executar algoritmos": {
+      "main": [
+        [
+          {
+            "node": "Resumo final",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {},
+  "versionId": "f5f445df-11f5-44c0-a6e6-928c1795bc26",
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "id": "metaheuristicas-8-rainhas",
+  "tags": []
+}
