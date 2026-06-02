@@ -2,39 +2,6 @@
 
 Projeto desenvolvido para a disciplina de Inteligência Artificial, aplicando **GRASP** e **Algoritmo Genético** ao problema das 8 rainhas.
 
-## Estrutura da pasta
-
-```text
-trabalho_metaheuristica_8_rainhas/
-├── dados/
-│   ├── resultados_execucoes.csv
-│   ├── resultados_execucoes.json
-│   └── stdout_resumo.json
-├── figuras/
-│   ├── fluxograma_geral.png
-│   ├── fluxograma_grasp.png
-│   ├── fluxograma_algoritmo_genetico.png
-│   ├── comparacao_tempo_medio.png
-│   ├── comparacao_iteracoes_geracoes.png
-│   ├── taxa_sucesso.png
-│   ├── fitness_final_por_execucao.png
-│   ├── tempo_por_execucao.png
-│   ├── iteracoes_geracoes_por_execucao.png
-│   └── boxplot_tempo.png
-├── n8n/
-│   └── workflow_metaheuristicas_8_rainhas.json
-├── relatorio/
-│   ├── relatorio_metaheuristicas_8_rainhas.tex
-│   └── relatorio_metaheuristicas_8_rainhas.pdf
-├── scripts/
-│   ├── executar_tudo.sh
-│   └── gerar_graficos.py
-├── src/
-│   └── metaheuristicas_8_rainhas.py
-├── README.md
-└── requirements.txt
-```
-
 ## Pré-requisitos
 
 - Python 3.10 ou superior;
